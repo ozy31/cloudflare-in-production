@@ -1,0 +1,17 @@
+# Terraform state, plans and local values hold zone IDs and the real test domain
+.terraform/
+*.tfstate*
+tfplan
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+
+# Unpublished drafts, raw screenshots and screenshot tooling (personal IDs inside)
+drafts/
+shots/
+
+# Publishing helpers (paste files, social posts)
+articles/*/medium-paste.html
+articles/*/src/
+
+.DS_Store
