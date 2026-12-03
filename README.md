@@ -7,7 +7,7 @@ A weekly article series on running Cloudflare in production: one feature per par
 | Part | Topic | Read |
 |---|---|---|
 | 1 | WAF rules: evaluation order, skip rules, block vs. challenge, Ray ID debugging | [Medium](https://medium.com/@aogazi31/cloudflare-waf-rules-run-in-order-put-them-in-the-wrong-one-and-you-block-your-own-users-c6941257cca8) · [source](articles/01-waf-rules/article.md) |
-| 2 | DNS: proxied vs. DNS-only, origin IP leaks, email records for non-sending domains, hidden CAA records, DNSSEC | [source](articles/02-dns/article.md) |
+| 2 | DNS: proxied vs. DNS-only, origin IP leaks, email records for non-sending domains, hidden CAA records, DNSSEC | [Medium](https://medium.com/@aogazi31/your-cloudflare-dns-records-can-undo-everything-the-proxy-does-7e8359df21b6) · [source](articles/02-dns/article.md) |
 | 3 | SSL/TLS | coming next |
 
 ## Test zone (Terraform)
