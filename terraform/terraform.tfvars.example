@@ -1,1 +1,2 @@
 zone_name = "example.com"
+origin_ip = "192.0.2.10"
